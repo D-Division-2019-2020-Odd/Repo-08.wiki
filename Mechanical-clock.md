@@ -10,3 +10,9 @@
 ### 2.time[the project sh0uld be given within a week]
 ### 3.weight[it should be light weight in order to hang it]
 ### 4.design of the clock
+### 5.clock should not make loud ticking sound
+# Functions of the clock
+### 1.proper indication of a time
+### 2.better battery backup
+### 3.proper alaram indication
+### 4.easy to use without any complication
