@@ -4,3 +4,9 @@
 ### 3.the clock should be made with better quality products
 ### 4.the hands of clock should be differenciable
 ![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6Oc0K_ztquxegDdYaTH3BTTWN8E9vruZ7FtFtbL3CqDOO_LCyA)# 
+
+# Constraints of project
+### 1.money[the project should cost between 1000 to 1500/-]
+### 2.time[the project sh0uld be given within a week]
+### 3.weight[it should be light weight in order to hang it]
+### 4.design of the clock
