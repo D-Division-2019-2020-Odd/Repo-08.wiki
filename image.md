@@ -1,1 +1,0 @@
-![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4In7RMdn7IssgN_-ZRqxfrl7R0-6P4UyrYhi9130yUOhWHSB-)
