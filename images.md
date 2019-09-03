@@ -1,1 +1,0 @@
-![books](https://images-na.ssl-images-amazon.com/images/I/51tjmefAkcL._SX331_BO1,204,203,200_.jpg)  ![book](https://images-na.ssl-images-amazon.com/images/I/41Gb5sVN3JL._SX313_BO1,204,203,200_.jpg) ![book](https://i.ebayimg.com/images/g/nEQAAOSwEbhbq09~/s-l1600.jpg)
