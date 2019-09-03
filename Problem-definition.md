@@ -15,3 +15,6 @@
 |13.escapement in mechanical clock|escapement regulates release of stored energy into predictable curve which translates into motion of hands around the dial|||*|
 |14.common clock controller devices ?|a)escapement powered by swinging pendulums and balance wheels b)electronic oscillator circuits|||*|
 |15.common oscillators uesd in mechanical clocks ?|1.balance wheel and pendulum for mechanical clock 2.quartz crystal in quartz clocks 3.vibrating electrons and atoms in atomic clocks|||*|
+|16.purpose of the clock|shuold show time in hours,minutes|||*|
+|17.should it have an alaram|need not|*|
+|18.how should the clock be operated ?|automatically|||*|
