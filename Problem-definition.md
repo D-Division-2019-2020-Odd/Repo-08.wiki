@@ -21,3 +21,25 @@
 |16.purpose of the clock|shuold show time in hours,minutes|||*|
 |17.should it have an alaram|need not|*|
 |18.how should the clock be operated ?|automatically|||*|
+
+## Objectives
+1.to build a mechanical clock
+2.digits should be in numericals
+3.hanging clock
+4.clock should be powered by balance wheel
+5.to use harmonic oscillator
+6.hand of pierced spade shape
+7.gear of sixty teeth
+8.it need not have an alaram
+
+## functions
+1.show time correctly
+2.escapement powered by swinging pendulums and balance wheel
+3.escapement regulates release of stored energy into predictable curve which translates into motion of hands around the dial
+4.operate automatically
+
+## constraints
+1.a good quality string
+2.price should range between 500 to 1000
+3.should be light 
+4.size should be of about 30cm by 15cm
