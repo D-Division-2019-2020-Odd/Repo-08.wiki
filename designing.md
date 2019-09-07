@@ -1,0 +1,1 @@
+![blackbox](https://www.guru99.com/images/stories/blackbox.png)
