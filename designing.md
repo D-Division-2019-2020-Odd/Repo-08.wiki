@@ -16,7 +16,11 @@ Outputs of the mechanical clock
 
 |s.no|outputs|
 |--|--|
-
+|1|sound energy|
+|2|displaying of time|
+|3|light energy|
+|4|displaying date and day|
+|5|heat energy|
 
 
 
