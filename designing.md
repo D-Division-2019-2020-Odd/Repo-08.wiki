@@ -3,26 +3,19 @@
 Inputs of the mechanical clock
 
 |s.no.|inputs|
-
 |--|--|
-
 |1|electrical energy|
-
 |2|lED|
-
 |3|programme commands|
-
 |4|gears|
-
 |5|frame|
-
 |6|digits or numbers|
-
 |7|glass or screen|
 
 Outputs of the mechanical clock
-|s.no|outputs|
 
+|s.no|outputs|
+|--|--|
 
 
 
