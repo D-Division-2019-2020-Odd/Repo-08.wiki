@@ -54,18 +54,22 @@ ASSIGNING WEIGHTS TO THE OBJECTIVES
 |PORTABILITY(5)|+++|++|DATUM|+|
 |AUTOMATIC(6)|++|++|DATUM|+|
 |AVAILABILITY OF MATERIALS(5)|++|+|DATUM|+|
-SCORE(+)|67|42|0|29|
-SCORE(-)|0|0|0|0|
-TOTAL|67|42|0|29|
+|SCORE(+)|67|42|0|29|
+|SCORE(-)|0|0|0|0|
+|TOTAL|67|42|0|29|
 
 the best selected idea is LINEAR MECHANICAL CLOCK
 
 JUSTIFICATIONS
 
-DESIGN IDEA 1
+DESIGN IDEA 1(linear clock)
+
+
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|
-|SHOW VALID TIME|
+|SHOW VALID TIME|16|comparatively,due to simplified programming it shows valid time even due to presence of limit and momentary switches accuracy in time can be expected|
+|COST|14|the materials used are light and small in size also not much parts are required compared to other designs|
+| PORTABILITY|15|as above mentioned since the parts used are light,small and also few in number portability is easier compared to other designs|
 
 
 
