@@ -7,9 +7,17 @@ OBJECTIVES
 
 
 1)show valid time
+
+
 2)cost
+
+
 3)portability
+
+
 4)automatic
+
+
 5)availability of materials
 
 
