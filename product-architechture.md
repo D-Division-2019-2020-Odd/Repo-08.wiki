@@ -74,4 +74,21 @@ DESIGN IDEA 1(linear clock)
 |AVAILABILITY OF MATERIALS|10|since the parts used are commonly heard nowadays ,compared to other designs the patrs can be easily available in the market|
 
 
+
+DESIGN IDEA 2(plot clock)
+
+
+|OBJECTIVES|SCORES GIVEN|JUSTIFICATIONS|
+|--|--|--|
+|SHOW VALID TIME|8|compared to linear clock,;programming in plot clock is little complicated and also to write numbers like 0 it is tough|
+|COST|7|the cost of materials used in plot clock is near to linear clock but comparatively in plot clock cost is little more |
+|PORTABILITY|10|again the materials are light in weight and easily available in market but compared to linear clock ,parts used in linear clock can be achieved easily|
+|AUTOMATIC|12|plot clock is also automatic once the particular programming is done exactly like in linear clock so same score is given|
+|AVAILABILITY OF MATERIALS|5|materials used in used are easily available in market but compared to linear clock parts are little complicated|
+
+
+
+
+
+
 ### 
