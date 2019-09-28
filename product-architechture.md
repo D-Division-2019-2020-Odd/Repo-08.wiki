@@ -100,4 +100,14 @@ DESIGN IDEA 3(electro-mechanical clock)
 |AVAILABILITY OF MATERIALS|0|Since due to complicated mechanism the parts used also are very complex hence its availability in market is difficult|
 
 
+DESIGN IDEA 4 (split-flap clock)
+
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATIONS|
+|--|--|--|
+|SHOW VALID TIME|8|display of time is very clear but mechanism involved in it is complex comparatively|
+|COST|7|the parts used are complicated when compared to others|
+|PORTABILITY|6|parts are normal in size but when compared parts of other designs are more easy |
+|AUTOMATIC|5|It is automatic but the resetting of time band is complex|
+|AVAILABILITY OF MATERIALS|6|the materials used are complicated when  compared to other designs| 
+
 ### 
