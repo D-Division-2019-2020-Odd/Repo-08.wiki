@@ -70,7 +70,8 @@ DESIGN IDEA 1(linear clock)
 |SHOW VALID TIME|16|comparatively,due to simplified programming it shows valid time even due to presence of limit and momentary switches accuracy in time can be expected|
 |COST|14|the materials used are light and small in size also not much parts are required compared to other designs|
 | PORTABILITY|15|as above mentioned since the parts used are light,small and also few in number portability is easier compared to other designs|
-
+|AUTOMATIC |12|since the clock is based on usage of arduino,once the programming is done it will show time automatically since the programming is easier compared to other design so it gains more points when compared to others|
+|AVAILABILITY OF MATERIALS|10|since the parts used are commonly heard nowadays ,compared to other designs the patrs can be easily available in the market|
 
 
 ### 
