@@ -89,6 +89,15 @@ DESIGN IDEA 2(plot clock)
 
 
 
+DESIGN IDEA 3(electro-mechanical clock)
+
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|--|--|--|
+|SHOW VALID TIME|0|in electromechanical clock displaying of time is complicated comparatively due to presence of hand and complicated mechanism|
+|COST|0| the materials or parts used are very complicated and huge in size therefore cost is high|
+|PORTABILITY|0|since the parts are  very huge and complicated it is very difficult transport|
+|AUTOMATIC|0|it is automatic but it is very difficult to handle due to complicated mechanism and very bulky in nature|
+|AVAILABILITY OF MATERIALS|0|Since due to complicated mechanism the parts used also are very complex hence its availability in market is difficult|
 
 
 ### 
