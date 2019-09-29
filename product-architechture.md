@@ -113,3 +113,22 @@
 ![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/subsystem.JPG)
 
 
+
+
+
+SUBSYSTEM INTERACTION
+
+
+SUBSYSTEM 1:INDICATION OF MINUTES
+
+
+|-|Subsystem 2|subsystem 3|
+|--|--|--|
+|energy interaction|0|0|
+|data interaction|0|0|
+|material interaction|1|1|
+|spatial interaction|1|1|
+
+
+
+
