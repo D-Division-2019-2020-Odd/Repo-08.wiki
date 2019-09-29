@@ -79,7 +79,7 @@
 
 |OBJECTIVES|SCORES GIVEN|JUSTIFICATIONS|
 |--|--|--|
-|SHOW VALID TIME|8|compared to linear clock,;programming in plot clock is little complicated and also to write numbers like 0 it is tough|
+|SHOW VALID TIME|8|compared to linear clock,programming in plot clock is little complicated and also to write numbers like 0 it is tough|
 |COST|7|the cost of materials used in plot clock is near to linear clock but comparatively in plot clock cost is little more |
 |PORTABILITY|10|again the materials are light in weight and easily available in market but compared to linear clock ,parts used in linear clock can be achieved easily|
 |AUTOMATIC|12|plot clock is also automatic once the particular programming is done exactly like in linear clock so same score is given|
