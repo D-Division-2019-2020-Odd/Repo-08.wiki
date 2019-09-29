@@ -3,8 +3,7 @@
 
 
 
-OBJECTIVES
-
+## OBJECTIVES
 
 1)show valid time
 
@@ -21,7 +20,7 @@ OBJECTIVES
 5)availability of materials
 
 
-ASSIGNING WEIGHTS TO THE OBJECTIVES
+## ASSIGNING WEIGHTS TO THE OBJECTIVES
 
 
 
@@ -58,11 +57,11 @@ ASSIGNING WEIGHTS TO THE OBJECTIVES
 |SCORE(-)|0|0|0|0|
 |TOTAL|67|42|0|29|
 
-the best selected idea is LINEAR MECHANICAL CLOCK
+### the best selected idea is LINEAR MECHANICAL CLOCK
 
-JUSTIFICATIONS
+## JUSTIFICATIONS
 
-DESIGN IDEA 1(linear clock)
+## DESIGN IDEA 1(linear clock)
 
 
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
@@ -75,7 +74,7 @@ DESIGN IDEA 1(linear clock)
 
 
 
-DESIGN IDEA 2(plot clock)
+## DESIGN IDEA 2(plot clock)
 
 
 |OBJECTIVES|SCORES GIVEN|JUSTIFICATIONS|
@@ -89,7 +88,7 @@ DESIGN IDEA 2(plot clock)
 
 
 
-DESIGN IDEA 3(electro-mechanical clock)
+##  DESIGN IDEA 3(electro-mechanical clock)
 
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|
@@ -100,7 +99,7 @@ DESIGN IDEA 3(electro-mechanical clock)
 |AVAILABILITY OF MATERIALS|0|Since due to complicated mechanism the parts used also are very complex hence its availability in market is difficult|
 
 
-DESIGN IDEA 4 (split-flap clock)
+## DESIGN IDEA 4 (split-flap clock)
 
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATIONS|
 |--|--|--|
