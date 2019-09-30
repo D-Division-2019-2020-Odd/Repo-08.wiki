@@ -136,3 +136,28 @@ there will be any material interaction and no spatial interaction since there is
  and degree of freedom 
 
 
+SUBSYSTEM 2 :INDICATION OF HOURS
+
+|-|subsystem 1|sub system 3|
+|--|--|--|
+|energy interaction|1|1|
+|data interaction|1|1|
+|material interaction|0|0|
+|spatial interaction|0|0|
+
+
+EXPLANATION:there will be exchange of energy i.e mechanical movements.there will be exchange of data commands with arduino There will be no material interaction since no exchange of material takes place
+
+
+
+SUBSYSTEM 3:RESETTING  OF TIME
+
+|-|subsystem 1|subsystem 2|
+|--|--|--|
+|energy interaction|1|1|
+|data interaction|1|1|
+|material interaction|0|0|
+|spatial interaction|0|0|
+
+EXPLANATION:all these three subsystem are interdependent on each other . for example limit switch and momentary switch dependent on each other in two different  sub system one stops the bar at desired time where as another enables the time bar to move forward after completion of particular time
+
