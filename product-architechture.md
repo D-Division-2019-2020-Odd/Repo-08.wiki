@@ -43,7 +43,7 @@
 
 
 
-
+## Pugh chart
 
 
 |OBJECTIVES|LINEAR CLOCK|PLOT-CLOCK|ELECTRO-MECHANICAL CLOCK|SPLIT-FLAP CLOCK|
@@ -57,7 +57,7 @@
 |SCORE(-)|0|0|0|0|
 |TOTAL|67|42|0|29|
 
-### the best selected idea is LINEAR MECHANICAL CLOCK
+### The best selected idea is LINEAR MECHANICAL CLOCK
 
 ## JUSTIFICATIONS
 
@@ -116,10 +116,10 @@
 
 
 
-SUBSYSTEM INTERACTION
+## SUBSYSTEM INTERACTION
 
 
-SUBSYSTEM 1:INDICATION OF MINUTES
+## SUBSYSTEM 1:INDICATION OF MINUTES
 
 
 |-|Subsystem 2|subsystem 3|
@@ -130,13 +130,14 @@ SUBSYSTEM 1:INDICATION OF MINUTES
 |spatial interaction|0|0|
 
 
-EXPLANATION:There will be exchange of energy i.e electrical energy is converted into mechanical energy(movement)
+## EXPLANATION:
+There will be exchange of energy i.e electrical energy is converted into mechanical energy(movement)
 there will be exchange of data i.e since we are using arduino it sends signals to limit and momentary switch 
 there will be any material interaction and no spatial interaction since there is no common geometrical design,constraint
  and degree of freedom 
 
 
-SUBSYSTEM 2 :INDICATION OF HOURS
+## SUBSYSTEM 2 :INDICATION OF HOURS
 
 |-|subsystem 1|sub system 3|
 |--|--|--|
@@ -146,11 +147,12 @@ SUBSYSTEM 2 :INDICATION OF HOURS
 |spatial interaction|0|0|
 
 
-EXPLANATION:there will be exchange of energy i.e mechanical movements.there will be exchange of data commands with arduino There will be no material interaction since no exchange of material takes place
+## EXPLANATION:
+there will be exchange of energy i.e mechanical movements.there will be exchange of data commands with arduino There will be no material interaction since no exchange of material takes place
 
 
 
-SUBSYSTEM 3:RESETTING  OF TIME
+## SUBSYSTEM 3:RESETTING  OF TIME
 
 |-|subsystem 1|subsystem 2|
 |--|--|--|
@@ -159,5 +161,6 @@ SUBSYSTEM 3:RESETTING  OF TIME
 |material interaction|0|0|
 |spatial interaction|0|0|
 
-EXPLANATION:all these three subsystem are interdependent on each other . for example limit switch and momentary switch dependent on each other in two different  sub system one stops the bar at desired time where as another enables the time bar to move forward after completion of particular time
+## EXPLANATION:
+all these three subsystem are interdependent on each other . for example limit switch and momentary switch dependent on each other in two different  sub system one stops the bar at desired time where as another enables the time bar to move forward after completion of particular time
 
