@@ -124,11 +124,15 @@ SUBSYSTEM 1:INDICATION OF MINUTES
 
 |-|Subsystem 2|subsystem 3|
 |--|--|--|
-|energy interaction|0|0|
-|data interaction|0|0|
-|material interaction|1|1|
-|spatial interaction|1|1|
+|energy interaction|1|1|
+|data interaction|1|1|
+|material interaction|0|0|
+|spatial interaction|0|0|
 
 
+EXPLANATION:There will be exchange of energy i.e electrical energy is converted into mechanical energy(movement)
+there will be exchange of data i.e since we are using arduino it sends signals to limit and momentary switch 
+there will be any material interaction and no spatial interaction since there is no common geometrical design,constraint
+ and degree of freedom 
 
 
