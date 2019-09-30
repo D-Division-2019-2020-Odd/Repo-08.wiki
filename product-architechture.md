@@ -59,6 +59,10 @@
 
 ### The best selected idea is LINEAR MECHANICAL CLOCK
 
+## Function tree for selected design
+
+![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/cluster%202.JPG)
+
 ## JUSTIFICATIONS
 
 ## DESIGN IDEA 1(linear clock)
