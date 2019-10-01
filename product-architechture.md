@@ -58,6 +58,7 @@
 |TOTAL|67|42|0|29|
 
 ### The best selected idea is LINEAR MECHANICAL CLOCK
+![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/linear%202.jpg)
 
 ## Function tree for selected design
 
