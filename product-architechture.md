@@ -168,4 +168,14 @@ there will be exchange of energy i.e mechanical movements.there will be exchange
 
 ## EXPLANATION:
 all these three subsystem are interdependent on each other . for example limit switch and momentary switch dependent on each other in two different  sub system one stops the bar at desired time where as another enables the time bar to move forward after completion of particular time
+Component hirarchey
+1.Limit switch 
+2.Momentary switch
+3.Servomotors
+4.stepper motors
+5.bars or slides
+6.arduino
+7.wiers
+
+
 
