@@ -62,7 +62,7 @@
 
 ## Function tree for selected design
 
-![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/cluster%202.JPG)
+![img](![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/f%20tree.JPG))
 
 ## JUSTIFICATIONS
 
