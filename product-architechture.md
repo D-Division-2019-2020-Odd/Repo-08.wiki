@@ -115,8 +115,8 @@
 |AVAILABILITY OF MATERIALS|6|the materials used are complicated when  compared to other designs| 
 
 
-![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/subsystem.JPG)
 
+![img](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-08/master/asubs.JPG)
 
 
 
