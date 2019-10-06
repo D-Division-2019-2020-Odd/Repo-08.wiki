@@ -23,4 +23,4 @@
 |1|Panel|Aluminium|Thick 6061|--|--|
 |3|Stepper motor|--|5v-12v|--|To provide potential|
 |4|Limit switch|--|--|2|To stop movement of gears|
-|5|Momentory switch|--|--|2|Continue the breaked movement of gears|
+|5|Momentary switch|--|--|2|Continue the breaked movement of gears|
