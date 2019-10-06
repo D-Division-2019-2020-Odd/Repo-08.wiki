@@ -1,6 +1,6 @@
 # Bill of material
 
-#SUBSYSTEM 1
+SUBSYSTEM 1
 
 ## Indication of minute
 
@@ -15,7 +15,7 @@
 |7|Momentary switch|--|--|2|Continue the breaked movement of gears|
 
 
-#SUBSYSTEM 2
+SUBSYSTEM 2
 ## Indication of hour
 
 |Si.no.|Part name|Material with which part is used|Description|Quantity|Fabrication|
