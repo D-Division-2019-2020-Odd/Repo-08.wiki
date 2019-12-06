@@ -12,7 +12,12 @@ SUBSYSTEM 1
 |4|Adafruit motor shield|--|--|1|--|
 |5|Stepper motor|--|5v-12v|--|To provide potential|
 |6|Limit switch|--|--|1|To stop movement of gears|
-|7|Momentary switch|--|--|2|Continue the breaked movement of gears|
+|7|Momentary switch|--|--|2|Continue the break movement of gears|
+
+
+
+
+
 
 
 SUBSYSTEM 2
