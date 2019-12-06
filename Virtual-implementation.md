@@ -17,34 +17,6 @@ SUBSYSTEM 1
 
 
 
-#SUBSYSTEM 1
-
-INDICATION OF  MINUTES
-FABRICATION
-*)Giving shape to the bar by laser cutting as well as back plate and mount plate.
-*)connecting mount plate as well as back plate using nut and bolts.
-*)using rack and pinion mechanism for movement using stepper motor.
-*)using aluminium panels for covering rack and gears.
-*)attaching radium stickers to the parts.
-
-
-
-
-
-
-
-#SUBSYSTEM 2
-
-INDICATION OF HOUR
-FABRICATION
-*)connecting the hour bar to the connected mount and back plate.
-*)using same rack and pinion mechanism for movement using stepper motor.
-*)using aluminium panels for covering rack and pinion.
-*)attaching the radium stickers to the parts. 
-
-
-
-
 
 
 
@@ -57,3 +29,61 @@ SUBSYSTEM 2
 |3|Stepper motor|--|5v-12v|--|To provide potential|
 |4|Limit switch|--|--|1|To stop movement of gears|
 |5|Momentary switch|--|--|2|Continue the breaked movement of gears|
+
+
+
+
+# SUBSYSTEM 1
+
+## INDICATION OF  MINUTES
+
+
+FABRICATION
+
+
+*)Giving shape to the bar by laser cutting as well as back plate and mount plate.
+
+
+*)connecting mount plate as well as back plate using nut and bolts.
+
+
+*)using rack and pinion mechanism for movement using stepper motor.
+
+
+*)using aluminium panels for covering rack and gears.
+
+
+*)attaching radium stickers to the parts.
+
+
+
+
+
+
+
+# SUBSYSTEM 2
+
+## INDICATION OF HOUR
+
+
+FABRICATION
+
+
+*)connecting the hour bar to the connected mount and back plate.
+
+
+*)using same rack and pinion mechanism for movement using stepper motor.
+
+
+*)using aluminium panels for covering rack and pinion.
+
+
+*)attaching the radium stickers to the parts. 
+
+
+
+
+
+
+
+
