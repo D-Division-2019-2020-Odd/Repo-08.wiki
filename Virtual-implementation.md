@@ -1,4 +1,4 @@
-# Bill of material
+### # Bill of material
 
 SUBSYSTEM 1
 
@@ -14,8 +14,26 @@ SUBSYSTEM 1
 |6|Limit switch|--|--|1|To stop movement of gears|
 |7|Momentary switch|--|--|2|Continue the break movement of gears|
 
+#MOTOR SIZING AND BATTERY SIZING
+since we use rack and pinion mechanism
+formula to calculate load torque(T L)=F*D/2*n
+ F=FA+mg
+ F=2*0.2*9.8
+ F=3.92N
+ diameter of rack(D)=0.02m
+ assume n=0.9
+ load torque= 3.92*0.02/2*0.9
+ load torque=3.92 Nm
+
+ total torque=load torque*factor of safety
+ given FOS =1.5
+ total torque=1.5*3.92
+             =0.433g-m
 
 
+FROM MOTOR SPECIFICATION TABLE
+rated RPM at 12v with torque 0.433g-m is 200
+               
 
 
 
@@ -29,6 +47,14 @@ SUBSYSTEM 2
 |3|Stepper motor|--|5v-12v|--|To provide potential|
 |4|Limit switch|--|--|1|To stop movement of gears|
 |5|Momentary switch|--|--|2|Continue the breaked movement of gears|
+
+
+
+
+
+
+
+
 
 
 
