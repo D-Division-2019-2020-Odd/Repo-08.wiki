@@ -66,7 +66,7 @@ formula to calculate load torque(T L)=F*D/2*n
 FROM MOTOR SPECIFICATION TABLE
 
 
-rated RPM at 12v with torque 0.433g-m is 200
+rated RPM at 12v with torque 0.433g-m is 20
 
 
                
